@@ -53,5 +53,7 @@ src/app/docs/contributing/
 src/app/docs/extending/
 src/app/docs/scripting/
 src/app/docs/simulator/
+src/app/docs/model-inference/
+src/app/docs/finding-lamella-sites/
 src/app/docs/screenshot-harness/
 public/doc/img/developers/
