@@ -38,6 +38,7 @@ export const PAGES = [
   ["extending", "docs/developers/extending.md", "Extending fibsemOS"],
   ["scripting", "SCRIPTING.md", "Scripting experiments"],
   ["simulator", "docs/simulator.md", "The simulator"],
+  ["finding-lamella-sites", "docs/finding-lamella-sites.md", "Finding lamella sites"],
   ["screenshot-harness", "docs/developers/screenshot-harness.md", "The screenshot harness"],
 ];
 const routeOf = new Map(PAGES.map(([slug, src]) => [src, `/docs/${slug}/`]));
