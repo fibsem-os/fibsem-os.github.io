@@ -26,7 +26,7 @@ const meta: MetaRecord = {
   correlation: "Spot burns and correlation",
   "grid-workflow": "Grid workflow",
   "-- developers": { type: "separator", title: "Developers" },
-  // These eight are written from a fibsem-os checkout by
+  // These nine are written from a fibsem-os checkout by
   // scripts/sync-developer-docs.mjs before every build and are gitignored; the
   // slugs here match its PAGES table. No timestamps: generated files have no
   // git history.
@@ -36,6 +36,7 @@ const meta: MetaRecord = {
   extending: { title: "Extending fibsemOS", theme: { timestamp: false } },
   scripting: { title: "Scripting experiments", theme: { timestamp: false } },
   simulator: { title: "The simulator", theme: { timestamp: false } },
+  "model-inference": { title: "Model inference", theme: { timestamp: false } },
   "finding-lamella-sites": { title: "Finding lamella sites", theme: { timestamp: false } },
   "screenshot-harness": { title: "The screenshot harness", theme: { timestamp: false } },
 };
